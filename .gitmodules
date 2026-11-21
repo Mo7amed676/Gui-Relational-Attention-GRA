@@ -1,0 +1,6 @@
+[submodule "external/gui-primitives"]
+	path = external/gui-primitives
+	url = https://github.com/Abrar2652/gui-primitives
+[submodule "external/GUI-AIMA"]
+	path = external/GUI-AIMA
+	url = https://github.com/sjz5202/GUI-AIMA
