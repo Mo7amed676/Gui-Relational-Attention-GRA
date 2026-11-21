@@ -1,0 +1,17 @@
+# data and heavy artefacts never go into git (see README, "What is not committed")
+data/*
+!data/.gitkeep
+runs/*
+!runs/.gitkeep
+*.npy
+*.npz
+*.pt
+*.safetensors
+# secrets
+.env
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/

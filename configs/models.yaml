@@ -1,0 +1,10 @@
+# Models evaluated on GUI-Primitives. hf_id values other than GUI-AIMA must be confirmed
+# against each model's official release before running.
+models:
+  gui_aima_3b:     {role: "evaluate + attention analysis", hf_id: "smz8599/GUI-AIMA-3B"}
+  qwen25vl_3b:     {role: "base reference for GUI-AIMA", hf_id: null}
+  qwen25vl_7b:     {role: "base reference + reproduction check", hf_id: null}
+  uitars15_7b:     {role: "evaluate only", hf_id: null}
+  gta1_7b:         {role: "evaluate only", hf_id: null}
+  osatlas_base_7b: {role: "evaluate + reproduction check", hf_id: null}
+  gui_cursor:      {role: "optional, if checkpoints are released", hf_id: null}

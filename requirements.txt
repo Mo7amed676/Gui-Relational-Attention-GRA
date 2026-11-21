@@ -1,0 +1,8 @@
+numpy
+scipy
+pillow
+pandas
+pytest
+huggingface_hub
+# Model inference (install the versions pinned by each upstream repo before running models):
+# torch, transformers  -> see external/GUI-AIMA/README.md and the GUI-Primitives environment.yml
