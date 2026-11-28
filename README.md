@@ -154,17 +154,6 @@ so large artifacts (the data archive, attention archives, raw result rows) live 
 
 **Reproducibility rules.** Fixed seeds, greedy decoding, real and synthetic arms reported separately, resumable runs.
 
-## 📝 How to cite
-
-```bibtex
-@misc{mahmoud2026relattn,
-  author = {Mahmoud, Mohamed},
-  title  = {GUI Relational Attention: where the relational answer passes in GUI grounding models},
-  year   = {2026},
-  url    = {https://github.com/Mo7amed676/Gui-Relational-Attention-GRA}
-}
-```
-
 ## 📚 References
 
 [1] GUI-Primitives, arXiv 2608.21832 · [2] GUI-Perturbed, arXiv 2604.14262 · [3] GUI-AIMA, arXiv 2511.00810 · [6] GTA1, arXiv 2507.05791 ·
