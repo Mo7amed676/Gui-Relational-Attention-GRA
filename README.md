@@ -88,7 +88,7 @@ Every comparison uses **8 random heads with the same layer mix** as control. Pat
 
 ## 📊 Results
 
-*(2026-11-28; GTA1-7B sweep and ablation are still running.)*
+*(2026-11-28; the GTA1-7B sweep and ablation are not finished yet.)*
 
 **Where is the answer decided?** Swapping the heads of one layer moves the click to the twin's target only for layers 18, 19 and 20, in both models with a finished sweep.
 
@@ -107,7 +107,7 @@ Zeroing the 8 heads breaks 90-92% of right answers; 8 random heads: 4-6%.
 
 **Where the effect holds.** It is established on the synthetic arm and is strongest for `list_ordinal` (patching 0.92-1.00 in all three models);
 for `rel_pos` it is weaker (0.5-0.9 in patching). The real arm has only 9 (Qwen), 17 (UI-TARS) and 15 (GTA1) items answered correctly, so patching
-cannot be tested there at scale. On the synthetic and real arms alike, the full tables are in `results/per_primitive_ci.csv`.
+cannot be tested there at scale. The full per-primitive tables for both arms are in `results/per_primitive_ci.csv`.
 
 <details>
 <summary><b>📏 What stage 1 (Measure) found</b></summary>
@@ -153,6 +153,17 @@ resumable `*.jsonl` files (one marker per finished pair or item) that were uploa
 so large artifacts (the data archive, attention archives, raw result rows) live in a private Hugging Face dataset.
 
 **Reproducibility rules.** Fixed seeds, greedy decoding, real and synthetic arms reported separately, resumable runs.
+
+## 📝 How to cite
+
+```bibtex
+@misc{mahmoud2026relattn,
+  author = {Mahmoud, Mohamed},
+  title  = {GUI Relational Attention: where the relational answer passes in GUI grounding models},
+  year   = {2026},
+  url    = {https://github.com/Mo7amed676/Gui-Relational-Attention-GRA}
+}
+```
 
 ## 📚 References
 

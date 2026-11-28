@@ -22,3 +22,6 @@ scripts/results_report.txt
 scripts/hf_results/
 scripts/*_with_token.py
 *_with_token.py
+
+upload_gp_data.py
+results/patch_rows_*.jsonl
