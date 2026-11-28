@@ -15,3 +15,10 @@ __pycache__/
 .venv/
 .pytest_cache/
 .ipynb_checkpoints/
+
+scripts/show_results_with_token.py
+gp_data.zip
+scripts/results_report.txt
+scripts/hf_results/
+scripts/*_with_token.py
+*_with_token.py
